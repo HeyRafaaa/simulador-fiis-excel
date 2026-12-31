@@ -65,10 +65,10 @@ Os pesos foram definidos como exemplos didáticos para testar o PROCV e a valida
 O mesmo exemplo foi recalculado em dois perfis, mantendo aporte de R$ 750, prazo de 10 anos, rendimento hipotético de 0,8% ao mês e yield de 0,6% ao mês: o patrimônio projetado é R$ 150.163,10 e os dividendos mensais são R$ 900,98; apenas a composição do aporte muda. Com taxa de rendimento zero, a projeção retorna R$ 90.000,00 (750 × 120). Os perfis devem somar 100%.
 
 ### Moderado
-![Simulador no perfil moderado](imagens/perfil-moderado.png)
+![Simulador no perfil moderado](perfil-moderado.png)
 
 ### Agressivo
-![Simulador no perfil agressivo](imagens/perfil-agressivo.png)
+![Simulador no perfil agressivo](perfil-agressivo.png)
 
 Todas as entradas são fictícias. As projeções são nominais e supõem taxa constante e reinvestimento durante a acumulação; não incluem impostos, custos, inflação nem variação das cotas ou dividendos. Não é uma recomendação de investimento.
 
